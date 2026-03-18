@@ -9,3 +9,4 @@ langchain-huggingface
 pypdf
 dotenv
 streamlit
+sentence-transformers
