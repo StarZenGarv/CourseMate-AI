@@ -1,0 +1,11 @@
+mistralai
+chromadb
+langchain
+langchain-mistralai
+langchain-community
+langchain-chroma
+langchain-text-splitters
+langchain-huggingface
+pypdf
+dotenv
+streamlit

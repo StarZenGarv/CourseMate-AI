@@ -1,0 +1,6 @@
+.env
+db/
+kb_pdfs/
+chat_histories/
+__pycache__/
+.venv/
